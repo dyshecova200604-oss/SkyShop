@@ -24,6 +24,10 @@ public class Article implements Searchable {
     }
 
     @Override
+    public UUID id() {
+        return null;
+    }
+
     public UUID getId() {
         return id;
     }
@@ -35,6 +39,10 @@ public class Article implements Searchable {
     }
 
     @Override
+    public String contentType() {
+        return "";
+    }
+
     public String getContentType() {
         return "ARTICLE";
     }

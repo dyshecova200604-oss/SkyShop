@@ -20,4 +20,22 @@ public class BasketItem {
     public int getQuantity() {
         return quantity;
     }
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        BasketItem that = (BasketItem) o;
+        return quantity == that.quantity && Objects.equals(product, that.product);
+    }
+    @Override
+    public int hashCode() {
+        return Objects.hash(product, quantity);
+    }
+    @Override
+    public String toString() {
+        return "BasketItem{" +
+                "product=" + product +
+                ", quantity=" + quantity +
+                '}';
+    }
 }
+

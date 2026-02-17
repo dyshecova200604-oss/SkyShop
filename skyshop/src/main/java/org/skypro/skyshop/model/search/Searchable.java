@@ -3,15 +3,21 @@ import java.util.Collection;
 import java.util.UUID;
 
 public interface Searchable {
-    // Геттеры
+
     String getTitle();
     String getDescription();
+    UUID id();
+
     UUID getId();
+
     String getSearchTerm();
+    String contentType();
+
     String getContentType();
+
     String getName();
     default String getStringRepresentation(){
-        return getName() + " - " + getContentType();    }
+        return getName() + " - " +  contentType();    }
 
-    Collection<Object> searchTerm();
+    Collection<Object>  searchTerm();
 }

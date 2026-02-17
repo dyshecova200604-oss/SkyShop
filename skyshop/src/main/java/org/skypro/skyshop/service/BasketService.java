@@ -13,6 +13,7 @@ import java.util.UUID;
 
 @Service
 public class BasketService {
+
     private final ProductBasket basket;
     private final StorageService storageService;
 
@@ -24,7 +25,7 @@ public class BasketService {
     public void addProduct(UUID id)  {
         Optional<Product> product = storageService.getProductById(id);
         if (product.isEmpty()) {
-            throw new NoSuchProductException("Продукт с ID " + id + " не найден");
+            throw new NoSuchProductException();
         }
         basket.addProduct(id);
     }

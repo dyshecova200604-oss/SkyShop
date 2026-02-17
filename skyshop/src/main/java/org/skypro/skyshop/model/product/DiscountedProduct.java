@@ -4,7 +4,7 @@ import java.util.Collection;
 import java.util.List;
 import java.util.UUID;
 
-public class DiscountedProduct extends org.skypro.skyshop.model.product.Product {
+public class DiscountedProduct extends Product {
     private final UUID id;
     private final int price;
     private final int discountPercent;
@@ -44,8 +44,18 @@ public class DiscountedProduct extends org.skypro.skyshop.model.product.Product 
     }
 
     @Override
+    public UUID id() {
+        return null;
+    }
+
+    @Override
     public UUID getId(){
         return id;
+    }
+
+    @Override
+    public String contentType() {
+        return "";
     }
 
     @Override

@@ -3,8 +3,8 @@ import java.util.stream.Collectors;
 import java.util.List;
 import org.skypro.skyshop.model.product.Product;
 public class UserBasket {
-   private final List<BasketItem> items;
-   private final int totalPrice;
+    private final List<BasketItem> items;
+    private final int totalPrice;
 
     public UserBasket (List<BasketItem> items) {
         this.items = items;
