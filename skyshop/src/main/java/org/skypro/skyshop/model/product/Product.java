@@ -14,6 +14,10 @@ public abstract class Product implements Searchable {
         this.name = name;
     }
 
+    public Product(UUID uuid, String дыня, int i) {
+        this.name = name;
+    }
+
 
     public abstract boolean isSpecial();
 

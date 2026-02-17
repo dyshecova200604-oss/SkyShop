@@ -15,7 +15,7 @@ public class SearchService {
     public Collection<SearchResult> search(String pattern) {
         return this.storageService.getSearchableItems()
                 .stream()
-                .filter( searchable -> searchable.getSearchTerm().contains(pattern))
+                .filter( searchable -> Boolean.parseBoolean(searchable.getClass().toString()))
                 .map(SearchResult::fromSearchable)
                 .collect(Collectors.toList());
     }

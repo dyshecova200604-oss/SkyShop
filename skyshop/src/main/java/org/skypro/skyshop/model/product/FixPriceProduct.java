@@ -31,8 +31,18 @@ public class FixPriceProduct extends org.skypro.skyshop.model.product.Product {
     }
 
     @Override
+    public UUID id() {
+        return null;
+    }
+
+    @Override
     public UUID getId(){
         return id;
+    }
+
+    @Override
+    public String contentType() {
+        return "";
     }
 
     @Override

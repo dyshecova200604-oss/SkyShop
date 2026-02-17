@@ -8,6 +8,7 @@ import org.skypro.skyshop.model.basket.UserBasket;
 import org.skypro.skyshop.model.product.Product;
 import org.skypro.skyshop.model.search.SearchResult;
 import org.skypro.skyshop.service.BasketService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -23,7 +24,7 @@ public class SkyShopController {
     private final SearchService searchService;
     private final StorageService storageService;
     private final BasketService basketService;
-
+@Autowired
     public SkyShopController (StorageService storageService,
                               SearchService searchService,
                               BasketService basketService ) {
@@ -34,7 +35,7 @@ public class SkyShopController {
 
     @GetMapping("/search")
     public Collection<SearchResult> search(@RequestParam String pattern) {
-        return searchService.search(pattern);
+        return (Collection<SearchResult>) searchService.search(pattern);
     }
 
     @GetMapping("/products")

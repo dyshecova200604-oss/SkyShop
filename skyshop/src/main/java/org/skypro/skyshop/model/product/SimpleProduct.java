@@ -54,9 +54,20 @@ public class SimpleProduct extends Product {
     }
 
     @Override
+    public UUID id() {
+        return null;
+    }
+
+    @Override
     public UUID getId(){
         return id;
     }
+
+    @Override
+    public String contentType() {
+        return "";
+    }
+
     @Override
     public Collection<Object> searchTerm() {
         return List.of();
